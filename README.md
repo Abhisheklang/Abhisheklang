@@ -1,0 +1,22 @@
+# Hi, I build things from scratch.
+
+Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages.
+Stack: TypeScript, React, Next.js, Node.js, Python, PostgreSQL.
+
+## What I've shipped
+
+**Quarry** - a working search engine for developer documentation, written from scratch in TypeScript, zero dependencies. Own robots-aware crawler, positional inverted index, BM25 ranking, snippet generation. 3,917 pages indexed (MDN, React, TypeScript, Node.js), 33,646 terms, ~5 ms searches, 14/14 tests passing.
+-> https://github.com/Abhisheklang/quarry
+
+**Pulse Analytics** - self-hosted, privacy-first web analytics. Core Web Vitals tracking, A/B testing, custom dashboards, revenue tracking, uptime checks, GDPR toolkit, warehouse export, plus **Ask Pulse**, an AI analytics assistant I built into it: ask a plain-English question and it answers from the site's own data using validated, allow-listed query plans (optional LLM parsing, built-in parser included). Published to npm as `@pulselytics/api-client` and `@pulselytics/mcp`. Docker image published to GHCR. CI green.
+-> https://github.com/Abhisheklang/pulse-analytics
+
+**PointGoblin** - real-time planning poker, built as a backend portfolio project. FastAPI, WebSockets, Redis pub/sub, PostgreSQL, JWT auth, React frontend, Docker. Load tested with 300 concurrent clients in one room: one vote reached all 300 in 192 ms, 300 simultaneous votes converged in 2.23 s, zero errors.
+-> https://github.com/Abhisheklang/pointgoblin
+
+**DeskDora** - a local-first desktop agent for Linux (Ubuntu/GNOME) that controls the entire PC: accessibility-tree grounding, Ollama-powered planning that runs fully offline, optional cloud planners via your own API key, a phone companion on your local network, a mandatory-confirmation safety layer, and a complete audit log of every action. Released as v3.7.3 with a .deb package.
+-> https://github.com/Abhisheklang/deskdora
+
+## Stack I can defend in an interview
+
+TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3
