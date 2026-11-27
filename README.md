@@ -17,6 +17,9 @@ Stack: TypeScript, React, Next.js, Node.js, Python, PostgreSQL.
 **DeskDora** - a local-first desktop agent for Linux (Ubuntu/GNOME) that controls the entire PC: accessibility-tree grounding, Ollama-powered planning that runs fully offline, optional cloud planners via your own API key, a phone companion on your local network, a mandatory-confirmation safety layer, and a complete audit log of every action. Released as v3.7.3 with a .deb package.
 -> https://github.com/Abhisheklang/deskdora
 
+**LoRA the Explorer** - a LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. I built the dataset myself (2,139 training examples, 324 held out, split by phrasing family so the test set asks in ways the model never trained on) and measured the base model against the tuned one on the same test set: exact-match plans went from 17.0% to 93.2%, schema-valid output from 44.1% to 99.4%.
+-> https://github.com/Abhisheklang/LoRA-the-Explorer
+
 ## Stack I can defend in an interview
 
-TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3
+TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face
