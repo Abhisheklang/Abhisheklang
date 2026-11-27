@@ -1,7 +1,7 @@
 # Hi, I build things from scratch.
 
-Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages.
-Stack: TypeScript, React, Next.js, Node.js, Python, PostgreSQL.
+Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages. I also fine-tuned a language model with LoRA and took its exact-match planning accuracy from 17% to 93% on phrasings it never trained on.
+Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch.
 
 ## What I've shipped
 
