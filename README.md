@@ -1,7 +1,7 @@
 # Hi, I build things from scratch.
 
 Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages. I also fine-tuned a language model with LoRA and took its exact-match planning accuracy from 17% to 93% on phrasings it never trained on.
-Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch.
+Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch, Rust.
 
 ## What I've shipped
 
@@ -20,6 +20,9 @@ Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch
 **LoRA the Explorer** - a LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. I built the dataset myself (2,139 training examples, 324 held out, split by phrasing family so the test set asks in ways the model never trained on) and measured the base model against the tuned one on the same test set: exact-match plans went from 17.0% to 93.2%, schema-valid output from 44.1% to 99.4%.
 -> https://github.com/Abhisheklang/LoRA-the-Explorer
 
+**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store. 101 tests passing, v2.1.0.
+-> https://github.com/Abhisheklang/UndoScope
+
 ## Stack I can defend in an interview
 
-TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face
+TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust
