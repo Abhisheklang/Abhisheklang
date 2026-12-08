@@ -23,6 +23,9 @@ Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch
 **UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store. 101 tests passing, v2.1.0.
 -> https://github.com/Abhisheklang/UndoScope
 
+**PageGlean** - a tool that turns web pages into clean markdown and structured data for LLM use. Scrape API and a web playground: fetch a page, strip it to its content, and get markdown back with a quality score and a token count. Measured on five public pages, the markdown used 52.6% to 95.0% fewer tokens than the raw HTML (74.9% on Wikipedia, 94.3% on MDN). The fetcher connects only to addresses it has validated first, so a page cannot redirect it to an internal address. TypeScript, Node.js, Express, Playwright, packaged with Docker.
+-> https://github.com/Abhisheklang/PageGlean
+
 ## Stack I can defend in an interview
 
 TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust
