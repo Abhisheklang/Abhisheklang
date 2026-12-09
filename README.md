@@ -1,7 +1,7 @@
 # Hi, I build things from scratch.
 
 Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages. I also fine-tuned a language model with LoRA and took its exact-match planning accuracy from 17% to 93% on phrasings it never trained on.
-Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch, Rust.
+Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, PostgreSQL, PyTorch, Rust.
 
 ## What I've shipped
 
@@ -28,4 +28,4 @@ Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, PyTorch
 
 ## Stack I can defend in an interview
 
-TypeScript - JavaScript - React - Next.js - Node.js - Python - FastAPI - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust
+TypeScript - JavaScript - React - Next.js - AngularJS - Node.js - Python - FastAPI - Django - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust
