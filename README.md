@@ -5,7 +5,7 @@ Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, 
 
 ## What I've shipped
 
-**Quarry** - a working search engine for developer documentation, written from scratch in TypeScript, zero dependencies. Own robots-aware crawler, positional inverted index, BM25 ranking, snippet generation. 3,917 pages indexed (MDN, React, TypeScript, Node.js), 33,646 terms, ~5 ms searches, 77/77 tests passing.
+**Quarry** - a working search engine for developer documentation, written from scratch in TypeScript, zero dependencies. Own robots-aware crawler, positional inverted index, BM25 ranking, snippet generation. 3,917 pages indexed (MDN, React, TypeScript, Node.js), 33,646 terms, ~5 ms searches.
 -> https://github.com/Abhisheklang/quarry
 
 **Pulse Analytics** - self-hosted, privacy-first web analytics. Core Web Vitals tracking, A/B testing, custom dashboards, revenue tracking, uptime checks, GDPR toolkit, warehouse export, plus **Ask Pulse**, an AI analytics assistant I built into it: ask a plain-English question and it answers from the site's own data using validated, allow-listed query plans (optional LLM parsing, built-in parser included). Published to npm as `@pulselytics/api-client` and `@pulselytics/mcp`. Docker image published to GHCR. CI green.
@@ -20,7 +20,7 @@ Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, 
 **LoRA the Explorer** - a LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. I built the dataset myself (2,139 training examples, 324 held out, split by phrasing family so the test set asks in ways the model never trained on) and measured the base model against the tuned one on the same test set: exact-match plans went from 17.0% to 93.2%, schema-valid output from 44.1% to 99.4%.
 -> https://github.com/Abhisheklang/LoRA-the-Explorer
 
-**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store, with builds for Linux, Windows and macOS. 105 tests passing, v2.1.0.
+**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store, with builds for Linux, Windows and macOS. v2.1.0.
 -> https://github.com/Abhisheklang/UndoScope
 
 **PageGlean** - a tool that turns web pages into clean markdown and structured data for LLM use. Scrape API and a web playground: fetch a page, strip it to its content, and get markdown back with a quality score and a token count. Measured on five public pages, the markdown used 52.6% to 95.0% fewer tokens than the raw HTML (74.8% on Wikipedia, 94.3% on MDN). The fetcher connects only to addresses it has validated first, so a page cannot redirect it to an internal address. TypeScript, Node.js, Express, Playwright, packaged with Docker.
