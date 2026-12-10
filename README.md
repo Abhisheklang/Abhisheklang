@@ -1,6 +1,6 @@
 # Hi, I build things from scratch.
 
-Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages. I also fine-tuned a language model with LoRA and took its exact-match planning accuracy from 17% to 93% on phrasings it never trained on.
+Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking, ~5 ms searches over 3,917 indexed pages. I also fine-tuned a language model with LoRA and took its exact-match planning accuracy from 17% to 93% on phrasings it never trained on. I also ship cross-platform desktop apps for Linux, Windows and macOS.
 Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, PostgreSQL, PyTorch, Rust.
 
 ## What I've shipped
@@ -20,7 +20,7 @@ Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, 
 **LoRA the Explorer** - a LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. I built the dataset myself (2,139 training examples, 324 held out, split by phrasing family so the test set asks in ways the model never trained on) and measured the base model against the tuned one on the same test set: exact-match plans went from 17.0% to 93.2%, schema-valid output from 44.1% to 99.4%.
 -> https://github.com/Abhisheklang/LoRA-the-Explorer
 
-**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store. 101 tests passing, v2.1.0.
+**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store, with builds for Linux, Windows and macOS. 101 tests passing, v2.1.0.
 -> https://github.com/Abhisheklang/UndoScope
 
 **PageGlean** - a tool that turns web pages into clean markdown and structured data for LLM use. Scrape API and a web playground: fetch a page, strip it to its content, and get markdown back with a quality score and a token count. Measured on five public pages, the markdown used 52.6% to 95.0% fewer tokens than the raw HTML (74.9% on Wikipedia, 94.3% on MDN). The fetcher connects only to addresses it has validated first, so a page cannot redirect it to an internal address. TypeScript, Node.js, Express, Playwright, packaged with Docker.
@@ -28,4 +28,4 @@ Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, 
 
 ## Stack I can defend in an interview
 
-TypeScript - JavaScript - React - Next.js - AngularJS - Node.js - Python - FastAPI - Django - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust
+TypeScript - JavaScript - React - Next.js - AngularJS - Node.js - Python - FastAPI - Django - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust - Linux - Windows - macOS
