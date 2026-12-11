@@ -29,3 +29,7 @@ Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, 
 ## Stack I can defend in an interview
 
 TypeScript - JavaScript - React - Next.js - AngularJS - Node.js - Python - FastAPI - Django - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust - Linux - Windows - macOS
+
+## Contact
+
+AbhishekAI0202@gmail.com
