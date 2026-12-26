@@ -1,34 +1,32 @@
-# Hi, I build things from scratch.
+# Abhishek Kumar
 
-Full-Stack Developer. I built a search engine from scratch: own crawler, inverted index, BM25 ranking. I also fine-tuned a language model with LoRA so it turns plain instructions into structured action plans. I also ship cross-platform desktop apps for Linux, Windows and macOS.
-Stack: TypeScript, React, Next.js, AngularJS, Node.js, Python, FastAPI, Django, PostgreSQL, PyTorch, Rust.
+Full-Stack Developer. I build web apps, desktop apps, developer tools and AI systems.
 
-## What I've shipped
+Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, Rust, PyTorch, Docker.
 
-**Quarry** - a working search engine for developer documentation, written from scratch in TypeScript, zero dependencies. Own robots-aware crawler, positional inverted index, BM25 ranking, snippet generation. It indexes developer documentation from MDN, React, TypeScript and Node.js.
--> https://github.com/Abhisheklang/quarry
+## Projects
 
-**Pulse Analytics** - self-hosted, privacy-first web analytics. Core Web Vitals tracking, A/B testing, custom dashboards, revenue tracking, uptime checks, GDPR toolkit, warehouse export, plus **Ask Pulse**, an AI analytics assistant I built into it: ask a plain-English question and it answers from the site's own data using validated, allow-listed query plans (optional LLM parsing, built-in parser included). Published to npm as `@pulselytics/api-client` and `@pulselytics/mcp`. Docker image published to GHCR.
+**Pulse** - analytics for websites, apps and products on your own server. Pageviews, screens, events, funnels, revenue, uptime, errors and session replays. No cookies, no IP address stored, no hosted service. Interface, email and reports in English, Hindi, Spanish, French, German, Portuguese and Japanese. API client and MCP server on npm, Docker image on GHCR.
 -> https://github.com/Abhisheklang/pulse-analytics
 
-**PointGoblin** - real-time planning poker, built as a backend portfolio project. FastAPI, WebSockets, Redis pub/sub, PostgreSQL, JWT auth, React frontend, Docker.
--> https://github.com/Abhisheklang/pointgoblin
-
-**DeskDora** - a local-first desktop agent for Linux (Ubuntu/GNOME) that controls the entire PC: accessibility-tree grounding, Ollama-powered planning that runs fully offline, optional cloud planners via your own API key, a phone companion on your local network, a mandatory-confirmation safety layer, and a complete audit log of every action. Released as v3.7.3 with a .deb package.
--> https://github.com/Abhisheklang/deskdora
-
-**LoRA the Explorer** - a LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. I built the dataset myself, split by phrasing family so the test set asks in ways the model never trained on, and measured the base model against the tuned one on the same test set.
--> https://github.com/Abhisheklang/LoRA-the-Explorer
-
-**UndoScope** - local-first file history in Rust. It watches folders, stores every version in a content-addressed store, and narrates changes as named semantic events instead of line diffs. Chunk-level dedup, whole-machine mode, folder rewind, history search, and an optional encrypted store, with builds for Linux, Windows and macOS. v2.1.0.
--> https://github.com/Abhisheklang/UndoScope
-
-**PageGlean** - a tool that turns web pages into clean markdown and structured data for LLM use. Scrape API and a web playground: fetch a page, strip it to its content, and get markdown back with a quality score and a token count. The fetcher connects only to addresses it has validated first, so a page cannot redirect it to an internal address. TypeScript, Node.js, Express, Playwright, packaged with Docker.
+**PageGlean** - turns web pages into clean markdown and structured data for LLM use. Scrape, crawl, map, batch and extract from a web UI, an API, or an MCP server with 21 tools. TypeScript and Python clients, Docker image.
 -> https://github.com/Abhisheklang/PageGlean
 
-## Stack I can defend in an interview
+**DeskDora** - desktop agent for Linux, Windows and macOS. Describe the outcome and it operates the computer through the accessibility tree, asking before it deletes, sends, submits or installs anything. A phone companion on your local network controls the desktop. Every step is logged with a screenshot.
+-> https://github.com/Abhisheklang/deskdora
 
-TypeScript - JavaScript - React - Next.js - AngularJS - Node.js - Python - FastAPI - Django - PostgreSQL - SQL - REST APIs - WebSockets - JWT / OAuth - Docker - Git / GitHub - CI/CD - Tailwind CSS - HTML5 / CSS3 - PyTorch - Hugging Face - Rust - Linux - Windows - macOS
+**UndoScope** - file history in Rust. It watches folders, stores versions in a content-addressed store, and names changes as semantic events for code and prose. Folder rewind, history search, optional encrypted store, builds for Linux, Windows and macOS.
+-> https://github.com/Abhisheklang/UndoScope
+
+**Quarry** - search engine for developer documentation. Own robots-aware crawler, inverted index, BM25 ranking with phrase and exclusion search, non-Latin text searchable. TypeScript, zero dependencies.
+-> https://github.com/Abhisheklang/quarry
+
+**PointGoblin** - real-time planning poker. Hidden votes, live reveal, agreement scoring. FastAPI, WebSockets, Redis, PostgreSQL, React, Docker.
+-> https://github.com/Abhisheklang/pointgoblin
+
+**LoRA the Explorer** - LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. Dataset split by phrasing family, base model measured against the tuned one on the same test set.
+-> https://github.com/Abhisheklang/LoRA-the-Explorer
+-> https://huggingface.co/AbhishekLang/LoRA-the-Explorer
 
 ## Contact
 
