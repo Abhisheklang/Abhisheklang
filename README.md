@@ -6,7 +6,7 @@ Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, Rust, P
 
 ## Projects
 
-**Pulse** - analytics for websites, apps and products on your own server. Pageviews, screens, events, funnels, revenue, uptime, errors and session replays. No cookies, no IP address stored, no hosted service. Interface, email and reports in English, Hindi, Spanish, French, German, Portuguese and Japanese. API client and MCP server on npm, Docker image on GHCR.
+**Pulse** - analytics for websites, apps and products on your own server. Pageviews, screens, events, funnels, revenue, uptime, errors and session replays. Interface, email and reports in English, Hindi, Spanish, French, German, Portuguese and Japanese. API client and MCP server on npm, Docker image on GHCR.
 -> https://github.com/Abhisheklang/pulse-analytics
 
 **PageGlean** - turns web pages into clean markdown and structured data for LLM use. Scrape, crawl, map, batch and extract from a web UI, an API, or an MCP server with 21 tools. TypeScript and Python clients, Docker image.
@@ -27,6 +27,13 @@ Stack: TypeScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, Rust, P
 **LoRA the Explorer** - LoRA fine-tune of Qwen2.5-1.5B-Instruct that turns plain instructions into structured JSON action plans. Dataset split by phrasing family, base model measured against the tuned one on the same test set.
 -> https://github.com/Abhisheklang/LoRA-the-Explorer
 -> https://huggingface.co/AbhishekLang/LoRA-the-Explorer
+
+**superskills** - agent skills covering UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks. Copy a skill folder into your agent skills directory.
+-> https://github.com/Abhisheklang/Superskills
+
+**confirmed-exoplanets** - 6,488 confirmed exoplanets from the NASA Exoplanet Archive, cleaned for tabular ML with a train/test split.
+-> https://github.com/Abhisheklang/confirmed-exoplanets
+-> https://huggingface.co/datasets/AbhishekLang/confirmed-exoplanets
 
 ## Contact
 
